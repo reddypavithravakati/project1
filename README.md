@@ -4,7 +4,7 @@ A pink luxury salon & spa website for **Angel's Beauty Parlour**, located in Tir
 
 ## 🌐 Live Site
 
-[View Website](https://your-username.github.io/angels-beauty-parlour)
+[View Website](https://every-redundant-softwaresuite--reddypavithrava.replit.app)
 
 ---
 
